@@ -1,3 +1,8 @@
+// Emberward Tactics — Wardens of the Ember Coast. The entry program for
+// this turn-based tactics game: it hands in the static game under game/
+// (five Wardens, three missions, terrain cover, flanking, enemy intent,
+// XP progression) together with the four screenshots, exactly as the
+// kit's starter layout prescribes. The game itself lives in game/src/.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
